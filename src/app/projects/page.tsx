@@ -6,6 +6,14 @@ import { ProjectItem } from "@/components/ProjectItem";
 
 const projectsList = [
   {
+    title: "KnowYourCar",
+    description:
+      "Built an installable, offline-capable PWA in Next.js 16 and React 19 that turns a mechanic's repair quote into a line-by-line breakdown, flagging high prices and DIY-friendly fixes. Built a 3D car viewer with React Three Fiber, featuring clickable parts, smooth camera fly-to animations and a custom GLSL X-ray shader.",
+    tag: "TechStars Startup Weekend 2026",
+    link: "https://github.com/bhumikaguptaa/KYC",
+    win: "Winner",
+  },
+  {
     title: "NexusAID",
     description:
       "Engineered an end-to-end blockchain-powered humanitarian payment pipeline on XRP Ledger, tokenizing fiat donations into RLUSD stablecoins with full transaction transparency from donation to disbursement. Architected a gasless recipient wallet system dynamically provisioning XRPL wallets tied to Humanitarian IDs, with SMS-based fallback via Twilio enabling fund access in internet-blackout crisis zones.",

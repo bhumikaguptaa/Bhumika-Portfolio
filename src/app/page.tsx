@@ -54,6 +54,12 @@ const honors = [
 
 const featuredProjects = [
   {
+    title: "KnowYourCar",
+    tag: "TechStars Startup Weekend — Winner",
+    desc: <>Installable, offline-capable PWA in <strong className="text-neutral-200 font-semibold">Next.js 16 and React 19</strong> that turns a mechanic&rsquo;s repair quote into a line-by-line breakdown, flagging high prices and DIY-friendly fixes. Features a 3D car viewer built with React Three Fiber, with clickable parts, smooth camera fly-to animations and a custom GLSL X-ray shader.</>,
+    link: "https://github.com/bhumikaguptaa/KYC",
+  },
+  {
     title: "NexusAID",
     tag: "HackKU — Overall Winner, General Track 1st Place",
     desc: <>End-to-end blockchain-powered humanitarian payment pipeline on <strong className="text-neutral-200 font-semibold">XRP Ledger</strong>, tokenizing fiat donations into RLUSD stablecoins with full transaction transparency from donation to disbursement. Gasless recipient wallets are dynamically provisioned per Humanitarian ID, with SMS-based fallback via Twilio for internet-blackout crisis zones.</>,
