@@ -54,6 +54,12 @@ const honors = [
 
 const featuredProjects = [
   {
+    title: "Orbit",
+    tag: "Capstone — Base Sepolia Testnet",
+    desc: <>Savings circles where a smart contract holds the pot instead of a person. Members lock deposits that cover missed payments, with fixed, random (<strong className="text-neutral-200 font-semibold">Chainlink VRF</strong>) or auction payout order, and can prove a clean payment record with a <strong className="text-neutral-200 font-semibold">Noir zero-knowledge proof</strong> without revealing their wallet. Full stack in Solidity, Next.js and FastAPI, with a live multi-phone demo.</>,
+    link: "https://github.com/bhumikaguptaa/orbit",
+  },
+  {
     title: "KnowYourCar",
     tag: "TechStars Startup Weekend — Winner",
     desc: <>Installable, offline-capable PWA in <strong className="text-neutral-200 font-semibold">Next.js 16 and React 19</strong> that turns a mechanic&rsquo;s repair quote into a line-by-line breakdown, flagging high prices and DIY-friendly fixes. Features a 3D car viewer built with React Three Fiber, with clickable parts, smooth camera fly-to animations and a custom GLSL X-ray shader.</>,

@@ -6,6 +6,13 @@ import { ProjectItem } from "@/components/ProjectItem";
 
 const projectsList = [
   {
+    title: "Orbit",
+    description:
+      "Built a decentralized savings-circle protocol on Base Sepolia where a smart contract, not an organizer, holds the pot. Wrote Solidity contracts enforcing deposits, deadlines and fixed, random (Chainlink VRF) or auction payout order, and a Noir zero-knowledge circuit that lets members prove a clean payment record without revealing their wallet. Shipped a Next.js frontend and FastAPI backend with a live demo where a room of people play a circle from their own phones.",
+    tag: "Capstone 2026",
+    link: "https://github.com/bhumikaguptaa/orbit",
+  },
+  {
     title: "KnowYourCar",
     description:
       "Built an installable, offline-capable PWA in Next.js 16 and React 19 that turns a mechanic's repair quote into a line-by-line breakdown, flagging high prices and DIY-friendly fixes. Built a 3D car viewer with React Three Fiber, featuring clickable parts, smooth camera fly-to animations and a custom GLSL X-ray shader.",
