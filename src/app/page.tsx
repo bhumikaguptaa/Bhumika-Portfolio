@@ -47,12 +47,6 @@ const awards = [
   { title: "Manhattan University International Analytics Competition", detail: "Best Poster Award", date: "May 2025" },
 ];
 
-const honors = [
-  "International Excellence Award (Top 0.1%)",
-  "Black-Babcock Excellence Award (Top 5%)",
-  "Undergraduate Research Award",
-  "University Honors Program",
-];
 
 const skills = [
   { label: "Languages", items: ["Python", "TypeScript/JavaScript", "Solidity", "SQL", "GLSL"] },
@@ -210,37 +204,6 @@ export default function Home() {
           </div>
         </motion.section>
 
-        {/* Skills */}
-        <motion.section
-          id="skills"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.3 }}
-          className="mb-24 scroll-mt-20"
-        >
-          <h3 className="text-2xl font-bold text-white mb-8 flex items-center gap-2">
-            <span className="w-2 h-2 bg-rose-600 rounded-full"></span>
-            Skills
-          </h3>
-          <div className="space-y-6">
-            {skills.map((group) => (
-              <div key={group.label}>
-                <h4 className="text-sm font-semibold text-neutral-500 mb-3">{group.label}</h4>
-                <div className="flex flex-wrap gap-3">
-                  {group.items.map((item) => (
-                    <span
-                      key={item}
-                      className="text-sm font-mono font-semibold text-rose-300 border border-rose-900/60 px-4 py-2 rounded-lg bg-rose-950/40"
-                    >
-                      {item}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </motion.section>
-
         {/* Projects */}
         <motion.section
           id="projects"
@@ -268,6 +231,37 @@ export default function Home() {
           </div>
         </motion.section>
 
+        {/* Skills */}
+        <motion.section
+          id="skills"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mt-24 scroll-mt-20"
+        >
+          <h3 className="text-2xl font-bold text-white mb-8 flex items-center gap-2">
+            <span className="w-2 h-2 bg-rose-600 rounded-full"></span>
+            Skills
+          </h3>
+          <div className="space-y-6">
+            {skills.map((group) => (
+              <div key={group.label}>
+                <h4 className="text-sm font-semibold text-neutral-500 mb-3">{group.label}</h4>
+                <div className="flex flex-wrap gap-3">
+                  {group.items.map((item) => (
+                    <span
+                      key={item}
+                      className="text-sm font-mono font-semibold text-rose-300 border border-rose-900/60 px-4 py-2 rounded-lg bg-rose-950/40"
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </motion.section>
+
         {/* Awards & Honors */}
         <motion.section
           id="awards"
@@ -280,7 +274,7 @@ export default function Home() {
             <span className="w-2 h-2 bg-rose-600 rounded-full"></span>
             Awards & Honors
           </h3>
-          <div className="space-y-12 border-l border-neutral-800 pl-8 ml-3 relative mb-10">
+          <div className="space-y-12 border-l border-neutral-800 pl-8 ml-3 relative">
             {awards.map((a, i) => (
               <div className="relative group" key={i}>
                 <div className="absolute -left-[39px] top-1 h-4 w-4 rounded-full border-2 border-neutral-800 bg-neutral-950 group-hover:border-rose-600 transition-colors" />
@@ -292,18 +286,6 @@ export default function Home() {
                   🏆 {a.detail}
                 </span>
               </div>
-            ))}
-          </div>
-
-          <h4 className="text-lg font-semibold text-neutral-200 mb-4">Honors & Scholarships</h4>
-          <div className="flex flex-wrap gap-3">
-            {honors.map((h, i) => (
-              <span
-                key={i}
-                className="text-sm font-mono font-semibold text-rose-300 border border-rose-900/60 px-4 py-2 rounded-lg bg-rose-950/40"
-              >
-                {h}
-              </span>
             ))}
           </div>
         </motion.section>
