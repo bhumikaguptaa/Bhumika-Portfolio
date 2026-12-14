@@ -14,8 +14,9 @@ const experience = [
     org: "Merble • New York City, NY",
     period: "June 2026 - August 2026",
     bullets: [
-      <>Building <strong className="text-neutral-200 font-semibold">4 OAuth-based marketplace integrations</strong> for two major CRMs, replacing one-off manual setups with a scalable model.</>,
-      <>Engineering a layoff signal pipeline reconciling federal WARN Act filings, improving distress detection across <strong className="text-neutral-200 font-semibold">8.7M+ worker records</strong>.</>,
+      <>Built <strong className="text-neutral-200 font-semibold">4 OAuth web marketplace integrations</strong> for 2 major CRMs, enabling <strong className="text-neutral-200 font-semibold">50+ clients</strong> to connect seamlessly.</>,
+      <>Engineered a layoff-signal pipeline reconciling WARN Act filings, flagging job-loss distress across <strong className="text-neutral-200 font-semibold">8.7M+ workers</strong>.</>,
+      <>Shipped <strong className="text-neutral-200 font-semibold">3 data signals</strong> to a production AI intent-detection pipeline ranking credit-union HELOC &amp; Refi leads.</>,
     ],
   },
   {
@@ -23,17 +24,17 @@ const experience = [
     org: "Just Food • Lawrence, KS",
     period: "January 2026 - May 2026",
     bullets: [
-      <>Led the redesign and deployment of the official website to improve user experience and digital presence.</>,
-      <>Analyzed <strong className="text-neutral-200 font-semibold">50,000+ donor records</strong> using SQL and Excel to uncover trends for historical performance tracking.</>,
+      <>Led the redesign and deployment of the organization&rsquo;s website supporting <strong className="text-neutral-200 font-semibold">300 weekly visitors</strong>.</>,
+      <>Analyzed <strong className="text-neutral-200 font-semibold">50,000+ donor records</strong> using SQL and Excel to surface giving trends for historical performance tracking.</>,
     ],
   },
   {
     role: "Undergraduate Research Engineer",
-    org: "Dr. Karthik Srinivasan, KU School of Business • Lawrence, KS",
+    org: "KU School of Business, Srinivasan Lab • Lawrence, KS",
     period: "December 2025 - Present",
     bullets: [
-      <>Co-authoring a journal submission to the Journal of Information Systems analyzing <strong className="text-neutral-200 font-semibold">777,902 human-preference observations</strong> across <strong className="text-neutral-200 font-semibold">362 LLMs</strong>.</>,
-      <>Quantified Pareto concentration in frontier AI: <strong className="text-neutral-200 font-semibold">8 of 25 orgs</strong> produce elite-tier models, and <strong className="text-neutral-200 font-semibold">9 of 37 months</strong> drive <strong className="text-neutral-200 font-semibold">80%</strong> of rating progress.</>,
+      <>Built a multi-model Python pipeline with Adaptive LASSO and clustering on <strong className="text-neutral-200 font-semibold">777,902 ratings of 362 LLMs</strong> to find correlations in AI ratings.</>,
+      <>Found <strong className="text-neutral-200 font-semibold">8 of 25 orgs</strong> build elite models and <strong className="text-neutral-200 font-semibold">9 of 37 months</strong> drove <strong className="text-neutral-200 font-semibold">80%</strong> of progress; co-authoring in the Journal of Information Systems.</>,
     ],
   },
 ];
@@ -41,23 +42,36 @@ const experience = [
 const awards = [
   { title: "Kirkendall Ideation Awards", detail: "1st Place", date: "January 2025" },
   { title: "Jayhawk Discovery Challenge (Entrepreneurship)", detail: "1st Place", date: "December 2025" },
-  { title: "Analytics Information Operations Case Competition", detail: "1st Place", date: "November 2025" },
+  { title: "Analytics Information Operations Case Competition", detail: "1st Place", date: "November 2026" },
+  { title: "National Cornhusker Business Honors Case Competition", detail: "3rd Place", date: "October 2026" },
   { title: "Manhattan University International Analytics Competition", detail: "Best Poster Award", date: "May 2025" },
 ];
 
 const honors = [
-  "International Excellence Award",
-  "Black-Babcock Excellence Award",
+  "International Excellence Award (Top 0.1%)",
+  "Black-Babcock Excellence Award (Top 5%)",
   "Undergraduate Research Award",
   "University Honors Program",
+];
+
+const skills = [
+  { label: "Languages", items: ["Python", "TypeScript/JavaScript", "Solidity", "SQL", "GLSL"] },
+  { label: "Frameworks", items: ["React", "Next.js", "React Native/Expo", "Node.js", "Express", "FastAPI", "Socket.IO", "wagmi/viem", "Foundry", "Pandas"] },
+  { label: "Web3 & Infra", items: ["Base", "XRP Ledger", "TRON", "Chainlink VRF", "EAS", "Noir (ZK)", "Supabase", "Vercel", "Git", "OAuth 2.0", "LLM APIs"] },
 ];
 
 const featuredProjects = [
   {
     title: "Orbit",
-    tag: "Capstone — Base Sepolia Testnet",
-    desc: <>Savings circles where a smart contract holds the pot instead of a person. Members lock deposits that cover missed payments, with fixed, random (<strong className="text-neutral-200 font-semibold">Chainlink VRF</strong>) or auction payout order, and can prove a clean payment record with a <strong className="text-neutral-200 font-semibold">Noir zero-knowledge proof</strong> without revealing their wallet. Full stack in Solidity, Next.js and FastAPI, with a live multi-phone demo.</>,
+    tag: "KUBI Capstone — Winner",
+    desc: <>Group savings circles where a smart contract holds the money, enabling households to get small-dollar credit. Deployed <strong className="text-neutral-200 font-semibold">Solidity</strong> contracts for <strong className="text-neutral-200 font-semibold">Chainlink VRF</strong> payouts and zero-knowledge proofs of a clean payment record, with a Next.js and FastAPI app and a live multi-phone demo.</>,
     link: "https://github.com/bhumikaguptaa/orbit",
+  },
+  {
+    title: "SeatSafe",
+    tag: "Solana — Consumer Applications Track",
+    desc: <>Ticket resale where your money only moves when the ticket does. Tickets are frozen <strong className="text-neutral-200 font-semibold">Token-2022</strong> assets on Solana with a resale price cap enforced in code, atomic fan-to-fan swaps, and an escrow vault that auto-refunds buyers of Ticketmaster and AXS tickets if the seller never delivers. Email login, dollar prices and gasless transactions keep crypto invisible to fans.</>,
+    link: "https://github.com/bhumikaguptaa/SeatSafe",
   },
   {
     title: "KnowYourCar",
@@ -191,6 +205,37 @@ export default function Home() {
                     </li>
                   ))}
                 </ul>
+              </div>
+            ))}
+          </div>
+        </motion.section>
+
+        {/* Skills */}
+        <motion.section
+          id="skills"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mb-24 scroll-mt-20"
+        >
+          <h3 className="text-2xl font-bold text-white mb-8 flex items-center gap-2">
+            <span className="w-2 h-2 bg-rose-600 rounded-full"></span>
+            Skills
+          </h3>
+          <div className="space-y-6">
+            {skills.map((group) => (
+              <div key={group.label}>
+                <h4 className="text-sm font-semibold text-neutral-500 mb-3">{group.label}</h4>
+                <div className="flex flex-wrap gap-3">
+                  {group.items.map((item) => (
+                    <span
+                      key={item}
+                      className="text-sm font-mono font-semibold text-rose-300 border border-rose-900/60 px-4 py-2 rounded-lg bg-rose-950/40"
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
               </div>
             ))}
           </div>

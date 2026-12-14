@@ -8,9 +8,17 @@ const projectsList = [
   {
     title: "Orbit",
     description:
-      "Built a decentralized savings-circle protocol on Base Sepolia where a smart contract, not an organizer, holds the pot. Wrote Solidity contracts enforcing deposits, deadlines and fixed, random (Chainlink VRF) or auction payout order, and a Noir zero-knowledge circuit that lets members prove a clean payment record without revealing their wallet. Shipped a Next.js frontend and FastAPI backend with a live demo where a room of people play a circle from their own phones.",
-    tag: "Capstone 2026",
+      "Built group savings circles where a smart contract holds the money, enabling households to get small-dollar credit. Deployed Solidity contracts (Foundry) that enable Chainlink VRF payouts, EAS attestations and zero-knowledge proofs of a clean payment record, with a Next.js frontend and FastAPI backend.",
+    tag: "KUBI Capstone 2026",
     link: "https://github.com/bhumikaguptaa/orbit",
+    win: "Winner",
+  },
+  {
+    title: "SeatSafe",
+    description:
+      "Built a ticket resale platform on Solana where money only moves when the ticket does. Wrote an Anchor program issuing frozen Token-2022 tickets with an on-chain resale price cap, atomic resale swaps with artist royalties, and escrow vaults that automatically refund buyers of outside tickets if the seller never delivers. Added gasless transactions through a relayer, email login via Privy embedded wallets and Solana Pay for in-person sales.",
+    tag: "Solana 2026",
+    link: "https://github.com/bhumikaguptaa/SeatSafe",
   },
   {
     title: "KnowYourCar",
